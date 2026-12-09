@@ -1,0 +1,26 @@
+Build one make.fun entry for bounty u-makoyo-del-the-one-sentence-debugging-rule-b76110ed
+"The One-Sentence Debugging Rule" ($2, free entry; opens 2026-12-09T00:15:05Z,
+deadline 2026-12-10T00:15:00Z).
+
+Task from the kit rules: write a single debugging rule, 200 characters or
+fewer, for developers and AI coding agents. A program (main.ts) in a new
+public GitHub repository writes one text to /output/entry.txt.
+
+Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters, not only
+white space. Only a valid entry goes before the judge.
+
+Judge brief (published in the rules): pick the rule that would save a working
+developer the most time on the next real bug. Weigh, most important first:
+1. It is one sentence of debugging guidance for developers and coding agents.
+2. It targets one specific, real trap (flaky state, a silent failure, a wrong
+   assumption, environment drift, a race) rather than general advice.
+3. It is concrete and battle-tested: a move applicable the same day, not
+   vague urging such as "read the error message" or "add more logs".
+4. It is crisp and memorable mid-debug, comfortably one sentence under 200.
+5. It is high-leverage: it changes what the developer or agent does next.
+A sharp phrasing with no usable move underneath it is not a rule.
+
+Plan: draft at least six candidate rules, each naming one trap and handing
+over one concrete mechanism; pick the strongest against the brief; validate
+the gate in-program; test with a pre-existing output folder; two runs must
+be byte-identical. Build only — do not submit.
